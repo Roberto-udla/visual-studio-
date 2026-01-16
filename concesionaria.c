@@ -86,7 +86,7 @@ int buscarVehiculosPreferencia() {
             v.precio <= PRESUPUESTO_RUBEN &&
             v.disponible == 1) {
 
-            printf("ID: %d | Modelo: %s | Anio: %d | Precio: %.2f\n",
+            printf("ID: %d . Modelo: %s . Anio: %d . Precio: %.2f\n",
                    v.id, v.modelo, v.anio, v.precio);
             encontrado = 1;
         }

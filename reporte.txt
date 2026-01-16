@@ -1,0 +1,20 @@
+Zona: Centro
+Promedio 30 días -> CO2: 372.87 SO2: 14.47 NO2: 28.60 PM2.5: 22.37
+Prediccion 24h -> CO2: 371.67 SO2: 13.33 NO2: 33.53 PM2.5: 21.93
+
+Zona: Norte
+Promedio 30 días -> CO2: 374.40 SO2: 14.50 NO2: 29.77 PM2.5: 20.63
+Prediccion 24h -> CO2: 365.73 SO2: 15.27 NO2: 29.40 PM2.5: 21.33
+
+Zona: Sur
+Promedio 30 días -> CO2: 375.33 SO2: 14.90 NO2: 29.80 PM2.5: 22.37
+Prediccion 24h -> CO2: 377.87 SO2: 15.13 NO2: 31.40 PM2.5: 20.87
+
+Zona: Este
+Promedio 30 días -> CO2: 373.40 SO2: 14.57 NO2: 29.33 PM2.5: 22.00
+Prediccion 24h -> CO2: 370.67 SO2: 13.40 NO2: 30.73 PM2.5: 25.07
+
+Zona: Oeste
+Promedio 30 días -> CO2: 368.73 SO2: 14.23 NO2: 28.97 PM2.5: 22.33
+Prediccion 24h -> CO2: 364.07 SO2: 14.93 NO2: 23.80 PM2.5: 18.07
+
